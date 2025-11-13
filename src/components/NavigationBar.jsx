@@ -63,7 +63,7 @@ function NavigationBar({ cartItemCount }) {
 
   React.useEffect(() => {
     const checkToken = () => {
-      const token = localStorage.getItem('MERNEcommerceToken');
+      const token = localStorage.getItem('DEEPACART_SESSION_TOKEN');
       setIsLoggedIn(Boolean(token));
     };
     checkToken();
@@ -86,7 +86,7 @@ function NavigationBar({ cartItemCount }) {
   };
 
   const handleLogout = () => {
-    localStorage.removeItem('MERNEcommerceToken');
+    localStorage.removeItem('DEEPACART_SESSION_TOKEN');
     setIsLoggedIn(false);
     notify({ severity: 'success', message: 'Signed out successfully.' });
     navigate('/');
@@ -261,7 +261,7 @@ function NavigationBar({ cartItemCount }) {
             </Menu>
             <Typography variant="h6" component="div" sx={{ flexGrow: 1, minWidth: 0 }}>
               <Link to="/" className="logo-link">
-                FUSION ELECTRONICS
+                DEEPACART
               </Link>
             </Typography>
           </>
@@ -269,16 +269,16 @@ function NavigationBar({ cartItemCount }) {
           <>
             <Typography variant="h6" component="div" sx={{ flexGrow: 1, display: 'flex', alignItems: 'center', gap: 1, minWidth: 0 }}>
               <Link to="/" className="logo-link">
-                FUSION ELECTRONICS
+                DEEPACART
               </Link>
               <Typography component="span" variant="caption" sx={{ color: 'rgba(255,255,255,0.75)', whiteSpace: 'nowrap' }}>
-                Elevate Your Everyday Tech
+                Curated Gear. Smarter Checkout.
               </Typography>
             </Typography>
             <form className="search-bar" ref={searchBarRef} onSubmit={e => e.preventDefault()}>
               <SearchIcon sx={{ color: 'rgba(255,255,255,0.7)' }} />
               <InputBase
-                placeholder="Search gadgets, accessories..."
+                placeholder="Search DeepaCart for gadgets, accessories..."
                 inputProps={{ 'aria-label': 'search' }}
                 value={searchQuery}
                 onChange={handleSearchChange}
@@ -387,7 +387,7 @@ function NavigationBar({ cartItemCount }) {
               variant="outlined"
               value={searchQuery}
               onChange={handleSearchChange}
-              placeholder="Search gadgets, accessories..."
+              placeholder="Search DeepaCart for gadgets, accessories..."
               fullWidth
               InputProps={{
                 startAdornment: (

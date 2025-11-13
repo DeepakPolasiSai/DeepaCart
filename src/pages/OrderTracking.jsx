@@ -323,7 +323,7 @@ function OrderTracking() {
                   )}
                 </Stack>
                 <Typography variant="caption" color="text.secondary">
-                  Having trouble locating your ID? Search your inbox for the subject “Fusion Electronics Order Confirmation”.
+                  Having trouble locating your ID? Search your inbox for the subject “DeepaCart Order Confirmation”.
                 </Typography>
               </Stack>
             </form>

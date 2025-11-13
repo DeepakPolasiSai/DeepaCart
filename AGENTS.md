@@ -1,8 +1,8 @@
-# AI Coding Agent Instructions for Fusion Electronics E-commerce
+# AI Coding Agent Instructions for DeepaCart Commerce Suite
 
 ## Project Overview
 
-**Fusion Electronics** is a production-ready, full-stack MERN (MongoDB, Express, React, Node.js) e-commerce application featuring:
+**DeepaCart Commerce Suite** is a production-ready, full-stack MERN (MongoDB, Express, React, Node.js) e-commerce application featuring:
 - Product browsing, search, and detailed views
 - Shopping cart and checkout flow with validation
 - User authentication (JWT-based)
@@ -352,7 +352,7 @@ POST /api/checkout/create-order
 #### State Management
 - **Global**: Cart state via React Context (`App.jsx`)
 - **Notifications**: `NotificationProvider.jsx` for toast messages
-- **Local Storage**: Cart persists across sessions (`fusionCart` key)
+- **Local Storage**: Cart persists across sessions (`deepacartCart` key)
 
 #### API Client (`src/services/apiClient.js`)
 - Axios instance with base URL configuration
@@ -985,12 +985,11 @@ vercel --prod
 ## Support and Contact
 
 For issues, questions, or contributions:
-- **GitHub Issues**: https://github.com/hoangsonww/MERN-Stack-Ecommerce-App/issues
-- **Email**: hoangson091104@gmail.com
-- **Author**: Son Nguyen (@hoangsonww)
+
+- **Author**: Deepak Polasi Sai (@DeepakPolasiSai)
 
 ---
 
 **Last Updated**: 2025-10-04
 **Version**: 1.1.0
-**Maintained by**: Fusion Electronics Team
+**Maintained by**: DeepaCart Team

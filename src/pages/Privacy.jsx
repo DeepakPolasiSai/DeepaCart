@@ -33,7 +33,7 @@ function Privacy() {
           Your trust is the most valuable tech we protect
         </Typography>
         <Typography variant="body1" color="text.secondary" sx={{ maxWidth: 680 }}>
-          We collect only what we need to ship exceptional products and continuously improve the Fusion experience. The details below outline exactly how it
+          We collect only what we need to ship exceptional products and continuously improve the DeepaCart experience. The details below outline exactly how it
           works.
         </Typography>
         <Typography variant="caption" color="text.secondary">

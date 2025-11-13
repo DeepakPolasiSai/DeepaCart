@@ -20,8 +20,8 @@ function Login() {
     try {
       const response = await apiClient.post('auth/login', { email, password });
       const token = response.data.token;
-      localStorage.setItem('MERNEcommerceToken', token);
-      notify({ severity: 'success', message: 'Welcome back! Redirecting…' });
+      localStorage.setItem('DEEPACART_SESSION_TOKEN', token);
+      notify({ severity: 'success', message: 'Welcome back to DeepaCart! Redirecting…' });
       setTimeout(() => {
         window.location.href = '/';
       }, 400);

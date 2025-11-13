@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Fusion Electronics** is a production-ready MERN stack e-commerce application with AI-powered product recommendations using vector databases (Pinecone, Weaviate, FAISS). The project consists of a React frontend, Express.js backend, MongoDB database, and vector database integrations for semantic product search and recommendations.
+**DeepaCart Commerce Suite** is a production-ready MERN stack e-commerce application with AI-powered product recommendations using vector databases (Pinecone, Weaviate, FAISS). The project consists of a React frontend, Express.js backend, MongoDB database, and vector database integrations for semantic product search and recommendations.
 
 ## Essential Commands
 
@@ -127,7 +127,7 @@ User views Product X
 
 ### Frontend Architecture
 
-**State Management**: React Context API for global cart state (`App.jsx`), with localStorage persistence (`fusionCart` key). No Redux—intentionally simple for this project size.
+**State Management**: React Context API for global cart state (`App.jsx`), with localStorage persistence (`deepacartCart` key). No Redux—intentionally simple for this project size.
 
 **API Client**: Centralized Axios instance with exponential backoff retry logic (`src/services/apiClient.js`). All API calls should use `withRetry()` wrapper for resilience.
 

@@ -97,7 +97,7 @@ const testimonials = [
   {
     name: 'Riley Chen',
     role: 'Content Creator',
-    quote: 'Fusion Electronics curates gear I didn’t even know I needed. The quality and delivery speed are unmatched.',
+    quote: 'DeepaCart curates gear I didn’t even know I needed. The quality and delivery speed are unmatched.',
   },
   {
     name: 'Morgan Patel',
@@ -612,7 +612,7 @@ function Home({ products, addToCart, error, loading }) {
             Loved by creators & innovators
           </Typography>
           <Typography variant="body1" color="text.secondary" textAlign="center" sx={{ mb: 4 }}>
-            Real stories from customers building their dream setups with Fusion Electronics.
+            Real stories from customers building their dream setups with DeepaCart.
           </Typography>
           <Grid container spacing={3}>
             {testimonials.map(testimonial => (

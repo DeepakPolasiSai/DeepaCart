@@ -103,7 +103,7 @@ function App() {
 
   React.useEffect(() => {
     try {
-      const storedCart = JSON.parse(localStorage.getItem('fusionCart'));
+      const storedCart = JSON.parse(localStorage.getItem('deepacartCart'));
       if (Array.isArray(storedCart) && storedCart.length) {
         setCart(storedCart);
       }
@@ -113,7 +113,7 @@ function App() {
   }, []);
 
   React.useEffect(() => {
-    localStorage.setItem('fusionCart', JSON.stringify(cart));
+    localStorage.setItem('deepacartCart', JSON.stringify(cart));
   }, [cart]);
 
   React.useEffect(() => {
@@ -150,7 +150,7 @@ function App() {
           });
 
           if (removedCount > 0) {
-            notify({ severity: 'info', message: 'We refreshed your cart to remove items that are no longer available.' });
+            notify({ severity: 'info', message: 'We refreshed your cart to remove items that are no longer available at DeepaCart.' });
           }
         }
       } catch (err) {
@@ -187,7 +187,7 @@ function App() {
           notify({ severity: 'info', message: 'Item is already in your cart.' });
           return prevCart;
         }
-        notify({ severity: 'success', message: 'Added to cart!' });
+        notify({ severity: 'success', message: 'Added to your DeepaCart bag!' });
         const normalized = { ...product, id: canonicalId, _id: canonicalId };
         return [...prevCart, normalized];
       });
@@ -197,7 +197,7 @@ function App() {
 
   const handleOrderComplete = React.useCallback(() => {
     setCart([]);
-    notify({ severity: 'success', message: 'Thank you for your order!' });
+    notify({ severity: 'success', message: 'Thank you for shopping with DeepaCart!' });
   }, [notify]);
 
   return (

@@ -59,7 +59,7 @@ describe('<Login />', () => {
 
     // now wait for localStorage to be updated
     await waitFor(() => {
-      expect(localStorage.getItem('MERNEcommerceToken')).toBe('abc123');
+      expect(localStorage.getItem('DEEPACART_SESSION_TOKEN')).toBe('abc123');
     });
 
     // and finally, the redirect

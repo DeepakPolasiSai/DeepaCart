@@ -1,4 +1,4 @@
-# Fusion Electronics: System Architecture Documentation
+# DeepaCart Commerce Suite: System Architecture Documentation
 
 ## Table of Contents
 
@@ -23,7 +23,7 @@
 
 ## Overview
 
-Fusion Electronics is a production-ready, full-stack e-commerce platform built on the MERN stack (MongoDB, Express.js, React.js, Node.js) with advanced AI-powered product recommendations using vector databases (Pinecone, Weaviate, FAISS).
+DeepaCart Commerce Suite is a production-ready, full-stack e-commerce platform built on the MERN stack (MongoDB, Express.js, React.js, Node.js) with advanced AI-powered product recommendations using vector databases (Pinecone, Weaviate, FAISS).
 
 ### Design Principles
 
@@ -843,7 +843,7 @@ graph TB
 - Pagination state
 
 #### Persistent State (localStorage)
-- Cart items: `localStorage.getItem('fusionCart')`
+- Cart items: `localStorage.getItem('deepacartCart')`
 - JWT token: `localStorage.getItem('authToken')`
 - User preferences (theme, language - future)
 
@@ -1341,7 +1341,7 @@ logger.info('Product recommendation generated', {
 
 ## Conclusion
 
-This architecture documentation provides a comprehensive overview of the Fusion Electronics e-commerce platform. The system is designed with modern best practices, emphasizing:
+This architecture documentation provides a comprehensive overview of the DeepaCart Commerce Suite. The system is designed with modern best practices, emphasizing:
 
 - **Modularity**: Clear separation of concerns
 - **Scalability**: Stateless design ready for horizontal scaling
@@ -1358,6 +1358,6 @@ For further details on specific components, refer to the inline code documentati
 
 **Last Updated**: 2025-10-04
 
-**Maintained by**: Fusion Electronics Team
+**Maintained by**: DeepaCart Team
 
-**Contact**: hoangson091104@gmail.com
+**Contact**: dpolasisai@gmail.com

@@ -1,8 +1,8 @@
 {
-  "name": "@hoangsonww/fusion-electronics-backend",
-  "displayName": "Fusion Electronics Backend",
-  "version": "1.1.1",
-  "description": "A backend server for Fusion Electronics - a MERN stack e-commerce website",
+  "name": "@deepakpolasisai/deepacart-backend",
+  "displayName": "DeepaCart Backend",
+  "version": "1.0.0",
+  "description": "API and recommendation services for DeepaCart, Deepak's customized MERN commerce platform.",
   "main": "index.js",
   "scripts": {
     "start": "nodemon index.js",
@@ -27,14 +27,14 @@
     "stripe",
     "ecommerce"
   ],
-  "author": "Son Nguyen",
+  "author": "Deepak Polasi Sai",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hoangsonww/MERN-Stack-Ecommerce-App.git"
+    "url": "git+https://github.com/DeepakPolasiSai/deepacart-commerce-suite.git"
   },
   "bugs": {
-    "url": "https://github.com/hoangsonww/MERN-Stack-Ecommerce-App/issues"
+    "url": "https://github.com/DeepakPolasiSai/deepacart-commerce-suite/issues"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
